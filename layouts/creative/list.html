@@ -9,4 +9,17 @@
     <article class="panel"><p class="eyebrow">{{ i18n "sound" }}</p><h2>{{ i18n "euphonium" }}</h2><p>{{ i18n "makingMusic" }}</p></article>
     <article class="panel"><p class="eyebrow">{{ i18n "watchRead" }}</p><h2>{{ i18n "anime" }}</h2><p>{{ i18n "animeDesc" }}</p></article>
   </section>
+  {{ with .Content }}<div class="wrap band prose">{{ . }}</div>{{ end }}
+  {{ with .RegularPages.ByDate.Reverse }}
+    <section class="wrap band" aria-labelledby="creative-posts">
+      <h2 id="creative-posts">{{ i18n "creativePosts" }}</h2>
+      <div class="registry">
+        {{ range . }}
+          <article class="registry-row">
+            <div><h3><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h3>{{ with .Description }}<p>{{ . }}</p>{{ end }}</div>
+          </article>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
 {{ end }}

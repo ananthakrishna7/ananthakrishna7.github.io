@@ -1,0 +1,35 @@
+[
+  {
+    "url": "https://github.com/ananthakrishna7/dl-raga-classifier",
+    "title": {
+      "en": "Carnatic Raga Classification",
+      "ja": "カルナータカ音楽のラーガ分類"
+    },
+    "description": {
+      "en": "Explores deep learning for raga classification, with audio preprocessing and model-training experiments.",
+      "ja": "音声の前処理とモデルの学習を通して、深層学習によるラーガ分類を検討しています。"
+    }
+  },
+  {
+    "url": "https://github.com/ananthakrishna7/pico_w_acsl_verification",
+    "title": {
+      "en": "Pico W Formal Verification",
+      "ja": "Pico Wの形式検証"
+    },
+    "description": {
+      "en": "Uses ACSL and Frama-C to check embedded C code for the Raspberry Pi Pico W.",
+      "ja": "ACSLとFrama-Cを使い、Raspberry Pi Pico W向けの組み込みCコードを検証するデモです。"
+    }
+  },
+  {
+    "url": "https://github.com/ananthakrishna7/opengl_wrapper",
+    "title": {
+      "en": "OpenGL Drawing Tools",
+      "ja": "OpenGL描画ツール"
+    },
+    "description": {
+      "en": "A Python and Pygame helper for drawing points, lines, circles, and arcs with modern OpenGL.",
+      "ja": "PythonとPygameを使い、点・線・円・円弧をOpenGLで描画するツールです。"
+    }
+  }
+]

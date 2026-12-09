@@ -26,9 +26,10 @@
   <div class="dashboard">
     <section class="panel">
       <h3>{{ i18n "projectsOnGitHub" }}</h3>
-      {{ range where hugo.Data.projects "name" "ragnarok" }}
-        <h4><a href="{{ .url }}">Ragnarok</a></h4>
-        <p>{{ i18n "ragnarokDescription" }}</p>
+      {{ $lang := site.Language.Name }}
+      {{ range index hugo.Data "featured-projects" }}
+        <h4><a href="{{ .url }}">{{ index .title $lang | default .title.en }}</a></h4>
+        <p>{{ index .description $lang | default .description.en }}</p>
       {{ end }}
       <a class="panel-action" href="{{ $projects.RelPermalink }}">{{ i18n "allProjects" }}</a>
     </section>

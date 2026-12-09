@@ -15,26 +15,21 @@ hugo server
 ## Update the site
 
 - Edit `content/resume.md` and `content/resume.ja.md` for the English and Japanese résumé. Both can be printed or saved as a PDF from the browser.
+- Edit `data/featured-projects.json` to curate the three homepage cards. This list is separate from the auto-generated GitHub directory.
 - The projects page uses `data/projects.json`, a snapshot of public, non-fork repositories. The build refreshes it when GitHub is reachable. Run `python3 scripts/sync-projects.py` to refresh it locally.
 - Set `spotify` and `spotifyLabel` in `hugo.toml` to display a public Spotify selection. Add a URL to `donations` to display a support link.
 - To display a rotating thoughts panel, add `data/thoughts.json` containing an array of strings.
 
-## Write bilingual blog posts
+## Write and preview posts with Obsidian
 
-Each post is an independent Markdown file. English uses plain `.md` and appears under `/blog/`. Japanese uses `.ja.md` and appears under `/ja/blog/`.
+Obsidian is optional. Use it to write Markdown and edit YAML properties. Hugo renders the site using Go templates under `layouts/`; posts do not need template code.
 
-```text
-content/blog/
-├── _index.md          # English blog index
-├── _index.ja.md       # Japanese blog index
-├── home-lab.md        # English post
-├── home-lab.ja.md     # Optional Japanese counterpart written in your own words
-└── origami.ja.md      # Japanese-only post
-```
+1. Draft in a private Obsidian vault. When the note and any images are ready to share, copy them into the portfolio checkout. Do not commit private drafts or vault settings: on this public repository, `draft: true` hides a page from the generated site, not from GitHub.
+2. Use `content/blog/` for technical writing or `content/creative/` for Hobbies. For example, run `hugo new content creative/my-first-fold.md` and edit the file. Keep the YAML front matter (`title`, `date`, `draft`, `description`); use ordinary Markdown links and images rather than Obsidian-only wikilinks or embeds.
+3. English uses `my-first-fold.md`; rename the counterpart `my-first-fold.ja.md` in the same folder to pair a Japanese translation. A post can exist in just one language. If the filenames differ, set the same `translationKey` on both.
+4. Run `hugo server -D` to preview, including drafts. Verify links and images in the browser. To publish, set `draft: false`, commit only the public files, and open a PR. Changes deploy from `main` after merge.
 
-A matching basename pairs the pages so the language switch opens the counterpart. To use different filenames or slugs for a pair, set the same `translationKey` in both files. For an independent post, use its own basename and omit `translationKey`. The language switch on an unpaired post opens the other language's blog index.
-
-Create a Japanese draft with `hugo new content blog/origami.ja.md` and change its title, summary, and body. Preview drafts with `hugo server -D`; publish by removing `draft: true`. The blog graph uses links in the Markdown.
+Hobbies keeps its introductory cards when no posts are published. New entries appear automatically as Markdown posts are published.
 
 IBM Plex is distributed under the SIL Open Font License. See `static/fonts/OFL.txt`.
 
