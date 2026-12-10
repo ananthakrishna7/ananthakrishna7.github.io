@@ -252,15 +252,6 @@
     "archived": false
   },
   {
-    "name": "dl-raga-classifier",
-    "url": "https://github.com/ananthakrishna7/dl-raga-classifier",
-    "description": "A Deep Learning approach to classify ragas.",
-    "language": "Jupyter Notebook",
-    "stars": 0,
-    "forks": 0,
-    "archived": false
-  },
-  {
     "name": "nextjs-dashboard",
     "url": "https://github.com/ananthakrishna7/nextjs-dashboard",
     "description": "A nextjs tutorial.",

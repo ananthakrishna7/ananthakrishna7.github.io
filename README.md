@@ -15,7 +15,7 @@ hugo server
 ## Update the site
 
 - Edit `content/resume.md` and `content/resume.ja.md` for the English and Japanese résumé. Both can be printed or saved as a PDF from the browser.
-- Edit `data/featured-projects.json` to curate the three homepage cards. This list is separate from the auto-generated GitHub directory.
+- Edit `data/featured-projects.json` to update the homepage cards to match the public GitHub pins, excluding this website repository. This list is separate from the auto-generated GitHub directory.
 - The projects page uses `data/projects.json`, a snapshot of public, non-fork repositories. The build refreshes it when GitHub is reachable. Run `python3 scripts/sync-projects.py` to refresh it locally.
 - Set `spotify` and `spotifyLabel` in `hugo.toml` to display a public Spotify selection. Add a URL to `donations` to display a support link.
 - To display a rotating thoughts panel, add `data/thoughts.json` containing an array of strings.
