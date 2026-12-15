@@ -8,7 +8,7 @@
       <label>{{ i18n "searchRepos" }}<input type="search" data-search placeholder='{{ i18n "repoPlaceholder" }}'></label>
       <label>{{ i18n "language" }}<select data-category><option value="">{{ i18n "allLanguages" }}</option>{{ range sort (uniq $languages) }}<option>{{ . }}</option>{{ end }}</select></label>
     </div>
-    <p class="meta" data-count aria-live="polite">{{ len $projects }} {{ i18n "repos" }}</p>
+    <p class="meta" data-count aria-live="polite">{{ len $projects }}{{ if ne site.Language.Name "ja" }} {{ end }}{{ i18n "repos" }}</p>
     {{ with i18n "repoLanguage" }}<p class="meta">{{ . }}</p>{{ end }}
     <div class="registry">
       {{ range $projects }}

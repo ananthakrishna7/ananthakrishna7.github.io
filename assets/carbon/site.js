@@ -24,10 +24,10 @@ if (themeButton) {
 
 const japanese = document.documentElement.lang === 'ja';
 const copy = japanese ? {
-  count: (n, blog) => blog ? `${n} 件の記事` : `${n} 件のリポジトリ`,
+  count: (n, blog) => blog ? `${n}件の記事` : `${n}件のリポジトリ`,
   noMatches: '条件に一致する記事はありません。',
-  empty: '記事が公開されると、ここにグラフが表示されます。',
-  note: '記事同士と、本文で参照している外部ページを線で結びます。',
+  empty: '記事を公開すると、ここにリンクのつながりが表示されます。',
+  note: '線をたどると、各記事からどの記事や外部ページにリンクしているかがわかります。',
   posts: '記事',
   references: '外部リンク',
   noReferences: '外部リンクはありません。',
@@ -248,6 +248,7 @@ function renderGraph(target, entries, allEntries) {
 
 for (const element of document.querySelectorAll('[data-filter]')) {
   const blog = element.hasAttribute('data-blog');
+  if (blog && !element.querySelector('[data-item]')) continue;
   const entries = [...element.querySelectorAll('[data-item]')].map(row => ({
     row,
     link: row.querySelector('h2 a'),

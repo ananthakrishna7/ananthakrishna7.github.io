@@ -7,7 +7,7 @@
     },
     "description": {
       "en": "Class notes and other writing in a Quartz-powered digital garden.",
-      "ja": "Quartzで作ったデジタルガーデン。授業ノートやその他の文章をまとめています。"
+      "ja": "大学の講義ノートや、趣味について書いた文章をQuartzで公開しています。"
     }
   },
   {
@@ -18,7 +18,7 @@
     },
     "description": {
       "en": "A Python and Pygame helper for drawing points, lines, circles, and arcs with modern OpenGL.",
-      "ja": "PythonとPygameを使い、点・線・円・円弧をOpenGLで描画するツールです。"
+      "ja": "PythonとPygameから、OpenGLで点や線、円、円弧を描くためのツールです。"
     }
   }
 ]

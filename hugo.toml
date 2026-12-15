@@ -55,7 +55,7 @@ enableGitInfo = false
   weight = 2
 
 [languages.ja.params]
-  description = "アナンタクリシュナン・バラジのポートフォリオ。ソフトウェア開発、技術記事、創作活動を紹介します。"
+  description = "アナンタクリシュナン・バラジのポートフォリオです。開発したソフトウェアや技術ブログ、趣味の作品を紹介しています。"
 
 [[languages.ja.menus.main]]
   name = "ホーム"
