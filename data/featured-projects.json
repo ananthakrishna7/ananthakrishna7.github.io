@@ -1,0 +1,24 @@
+[
+  {
+    "url": "https://github.com/ananthakrishna7/digital-garden",
+    "title": {
+      "en": "Digital Garden",
+      "ja": "デジタルガーデン"
+    },
+    "description": {
+      "en": "Class notes and other writing in a Quartz-powered digital garden.",
+      "ja": "大学の講義ノートや、趣味について書いた文章をQuartzで公開しています。"
+    }
+  },
+  {
+    "url": "https://github.com/ananthakrishna7/opengl_wrapper",
+    "title": {
+      "en": "OpenGL Drawing Tools",
+      "ja": "OpenGL描画ツール"
+    },
+    "description": {
+      "en": "A Python and Pygame helper for drawing points, lines, circles, and arcs with modern OpenGL.",
+      "ja": "PythonとPygameから、OpenGLで点や線、円、円弧を描くためのツールです。"
+    }
+  }
+]
